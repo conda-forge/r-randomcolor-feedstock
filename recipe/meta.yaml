@@ -3,7 +3,7 @@
 
 package:
   name: r-randomcolor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: cbae51a47a92b2cc3d5ab48877818404429fb73fc795430ec622a8dff20f1067
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   rpaths:
     - lib/R/lib/
